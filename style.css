@@ -1,0 +1,806 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  height: fit-content;
+  width: 100%;
+  padding: 0 4vw;
+}
+
+.page1 {
+  background-color: #ffffff;
+  height: 100vh;
+  width: 100%;
+}
+
+.nav {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(169, 169, 169);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.logo img {
+  height: 5vh;
+}
+
+.logo button {
+  padding: 5px 10px;
+  background-color: #edded5;
+  border-radius: 2vw;
+  border: none;
+  font-weight: 500;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.nav-dets {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.nav-dets a {
+  text-decoration: none;
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+  font-size: 1vmax;
+}
+
+.nav-dets a span {
+  background-color: #edded5;
+  border-radius: 50%;
+  padding: 1px 2px;
+}
+
+.nav-dets button {
+  height: 5vh;
+  width: 7vw;
+  font-family: "Times New Roman", Times, serif;
+  border-radius: 2vw;
+  background-color: transparent;
+  transition: all ease 0.3s;
+}
+
+.nav-dets button:hover {
+  background-color: black;
+  color: white;
+}
+
+.page1-content {
+  height: 90vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.page1-content h1 {
+  font-size: 7vw;
+  font-weight: 500;
+}
+
+.page1-content h1:nth-child(2) {
+  margin-top: -6vh;
+}
+
+.page1-content p {
+  font-size: 2.2vw;
+  font-family: "Times New Roman", Times, serif;
+  width: 50%;
+}
+
+.page1-content button {
+  height: 8vh;
+  width: 12vw;
+  border-radius: 2vw;
+  background-color: #000000;
+  color: white;
+  font-size: 1.2vw;
+  margin-top: 4vh;
+}
+
+.banner {
+  height: 10vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  white-space: nowrap;
+}
+
+.innrer-banner{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  animation-name: mentorsLoveYou;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.innrer-banner img{
+  margin-left: 5vw;
+}
+
+@keyframes mentorsLoveYou {
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-100%);
+  }
+}
+
+
+.grid {
+  height: 60vh;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.box {
+  height: 50vh;
+  width: 21vw;
+  background-color: #f3f4f5;
+  padding: 4vh 2vw;
+}
+
+.box h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  font-size: 2vw;
+}
+
+.box p {
+  font-size: 1.1vw;
+  color: rgb(106, 106, 106);
+  font-family: "Times New Roman", Times, serif;
+  margin-top: 2vh;
+  width: 65%;
+}
+
+.box a {
+  color: black;
+  display: inline-block;
+  margin-top: 2vh;
+}
+
+.page2 {
+  height: fit-content;
+  width: 100%;
+}
+
+.page2 h6 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1vw;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.line {
+  height: 2px;
+  width: 100%;
+  background-color: gray;
+  margin-top: 5vh;
+  margin-bottom: 5vh;
+}
+
+.title {
+  display: flex;
+  height: fit-content;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title h1 {
+  font-size: 4.5vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+
+.title button {
+  height: 7vh;
+  width: 8vw;
+  border-radius: 2vw;
+  font-weight: 500;
+  font-size: 1vw;
+  font-family: "Times New Roman", Times, serif;
+  border: 2px solid black;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.title button:hover {
+  background-color: black;
+  color: white;
+}
+
+.parent {
+  margin-top: 5vh;
+  height: 150vh;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  row-gap: 2vh;
+  column-gap: 2vw;
+}
+
+.div1 img,
+.div2 img,
+.div3 img,
+.div4 img {
+  height: 90%;
+  width: 100%;
+  object-fit: cover;
+  transition: all ease-in-out 0.4s;
+}
+
+.container img:hover {
+  scale: 1.1;
+}
+
+.container {
+  overflow: hidden;
+}
+
+.sub-title {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sub-title h4 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  font-size: 1.4vw;
+}
+
+.sub-title button {
+  height: 4vh;
+  width: 6vw;
+  background-color: transparent;
+  border-radius: 2vw;
+  transition: all 0.3s ease;
+}
+
+.sub-title button:hover {
+  background-color: black;
+  color: white;
+}
+
+.div1 {
+  grid-column: span 2 / span 2;
+  grid-row: span 5 / span 5;
+  overflow: hidden;
+}
+
+.div2 {
+  grid-column: span 2 / span 2;
+  grid-row: span 5 / span 5;
+  grid-column-start: 3;
+  overflow: hidden;
+}
+
+.div3 {
+  grid-column: span 2 / span 2;
+  grid-row: span 5 / span 5;
+  grid-row-start: 6;
+  overflow: hidden;
+}
+
+.div4 {
+  grid-column: span 2 / span 2;
+  grid-row: span 5 / span 5;
+  grid-column-start: 3;
+  grid-row-start: 6;
+  overflow: hidden;
+}
+
+.page3 {
+  height: fit-content;
+  width: 100%;
+}
+
+.page3 h6 {
+  text-transform: uppercase;
+  font-size: 1vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  margin-top: 2vh;
+}
+
+.parent-2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 4vh;
+  height: 100vh;
+}
+
+.div6 {
+  grid-row: span 4 / span 4;
+  background-color: #f1f5f9;
+  padding: 2vh 2vw;
+}
+
+.div6 h1 {
+  margin-top: 4vh;
+}
+
+.parent-2 h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.5vw;
+  font-weight: 400;
+}
+
+.div6 button {
+  height: 8vh;
+  width: 10vw;
+  border-radius: 2vw;
+  border: none;
+  background-color: black;
+  color: white;
+  margin-top: 12vh;
+}
+
+.div7 {
+  grid-row: span 4 / span 4;
+  background-color: #f1f6f5;
+  padding: 2vh 2vw;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.div7 h1 {
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.div8 {
+  grid-row: span 4 / span 4;
+  background-color: #f8f8f8;
+  padding: 2vh 2vw;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.div8 h1 {
+  text-transform: uppercase;
+}
+
+.div9 {
+  grid-row: span 4 / span 4;
+  padding: 2vh 2vw;
+}
+
+.div10 {
+  grid-row: span 4 / span 4;
+  padding: 2vh 2vw;
+  grid-row-start: 5;
+}
+
+.div11 {
+  grid-row: span 4 / span 4;
+  padding: 2vh 2vw;
+  grid-row-start: 5;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  background-color: #f8f8f8;
+}
+
+.div11 h1 {
+  text-transform: uppercase;
+}
+
+.div12 {
+  grid-row: span 4 / span 4;
+  padding: 2vh 2vw;
+  grid-row-start: 5;
+  background-color: #f8ede3;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.div12 h1 {
+  text-transform: uppercase;
+}
+
+.div13 {
+  grid-row: span 4 / span 4;
+  padding: 2vh 2vw;
+  grid-row-start: 5;
+  background-color: #fffae7;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.page4 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.page4 h1 {
+  margin-top: 10vh;
+  text-align: left;
+  margin-top: -2vh;
+  font-size: 4vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+
+.desp-box {
+  height: 50vh;
+  width: 48vw;
+  display: flex;
+}
+
+.desp-box p {
+  font-size: 1.4vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+
+.left {
+  height: 100%;
+  width: 50%;
+  padding: 1vh 1vw;
+}
+
+.right {
+  height: 100%;
+  width: 50%;
+  padding: 1vh 1vw;
+}
+
+.page5 {
+  height: 100vh;
+  width: 100%;
+}
+
+.page5-cont {
+  height: 60%;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 10vh;
+}
+
+.page5-box {
+  height: 100%;
+  width: 23%;
+  background-color: #f1f6f5;
+}
+
+.page5-box:nth-child(1) {
+  padding: 4vh 2vw;
+}
+
+.page5-box img {
+  height: 85%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.page5-box h6 {
+  font-size: 1vw;
+  text-transform: uppercase;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+
+.page5-box h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  width: 50%;
+  margin-top: 5vh;
+}
+
+.page5-box p {
+  font-family: "Times New Roman", Times, serif;
+  color: gray;
+  width: 50%;
+  margin-top: 2vh;
+}
+
+.about {
+  height: 6vh;
+  width: 8vw;
+  border-radius: 2vw;
+  background-color: #000000;
+  color: white;
+  border: none;
+  margin-top: 4vh;
+}
+
+.sub5-title {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 15%;
+  width: 100%;
+}
+
+.sub5-title h4 {
+  font-size: 1.5vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+.sub5-title button {
+  height: 3vh;
+  width: 5vw;
+  border-radius: 1vw;
+  border: 1px solid black;
+  background-color: transparent;
+}
+
+.page6 {
+  height: 100vh;
+  width: 100%;
+}
+
+.page6-div {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.logo-div:nth-child(1) {
+  border-bottom: 2px solid rgb(236, 236, 236);
+}
+
+.logo-div {
+  height: 100%;
+  width: 25%;
+  display: flex;
+  align-items: center;
+}
+
+.deps-div {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 2px solid #ececec;
+}
+
+.deps-div h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2vw;
+  font-weight: 400;
+}
+
+.deps-div p {
+  font-size: 1vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  padding-bottom: 4vh;
+}
+
+.deps-div p:nth-child(2) {
+  margin-top: 5vh;
+}
+
+.page7 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page7-cont {
+  background-color: #f1f6f5;
+  height: 80%;
+  width: 100%;
+  padding: 14vh 8vw;
+  display: flex;
+  justify-content: space-between;
+}
+
+.page7-cont h6 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.inner-div-page7 {
+  height: 100%;
+  width: 70%;
+}
+
+.inner-div-page7 h1 {
+  font-size: 4.5vw;
+  font-weight: 400;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.inner-div-page7 p {
+  font-size: 2vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  width: 75%;
+  margin-top: 2vh;
+}
+
+.inner-div-page7 button {
+  height: 6vh;
+  width: 8vw;
+  border-radius: 2vw;
+  border-radius: 2vw;
+  background-color: black;
+  color: white;
+  border: none;
+  margin-top: 4vh;
+}
+
+.page8 {
+  height: 80vh;
+  width: 100%;
+}
+
+.page8-cont {
+  height: 70%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page8-box {
+  height: 100%;
+  width: 24%;
+}
+
+.page8-box img {
+  height: 70%;
+  width: 100%;
+  object-fit: cover;
+  transition: all 0.4s ease-in-out;
+}
+
+.page8-box h4 {
+  font-size: 1.5vw;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+}
+
+.page8-box a {
+  text-decoration: none;
+  margin-top: 5vh;
+  display: inline-block;
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.footer {
+  height: 80vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid rgb(209, 209, 209);
+  justify-content: space-between;
+}
+
+.footer-box {
+  height: 70%;
+  width: 24%;
+}
+
+.footer-box img {
+  height: 5vh;
+}
+
+.icon-div {
+  height: 10vh;
+  width: 100%;
+  margin-top: 5vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.icon-div i {
+  font-size: 1.5vw;
+  margin-left: 0.3vw;
+  border-radius: 50%;
+  height: 5vh;
+  width: 5vh;
+  background-color: #f0f8ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  background-color: rgb(226, 226, 226);
+}
+
+.footer-box h4 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  font-size: 1.5vw;
+}
+
+.footer-box a {
+  display: block;
+  padding-top: 1vh;
+  padding-bottom: 1vh;
+  text-decoration: none;
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.footer-box button {
+  height: 7vh;
+  width: 12vw;
+  border-radius: 2vw;
+  border: none;
+  background-color: black;
+  color: white;
+  margin-top: 2vh;
+}
+
+.footer-ka-bhe-footer {
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-ka-bhe-footer h4 {
+  font-size: 1vw;
+  font-weight: 400;
+  font-family: "Times New Roman", Times, serif;
+  color: gray;
+}
+
+.footer-ka-bhe-footer span {
+  color: black;
+  text-decoration: underline;
+  font-weight: 500;
+}
